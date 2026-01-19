@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>onchange Example</title>
+</head>
+
+<body>
+
+  <h2>Choose a color</h2>
+
+  <select onchange="showColor(this)">
+    <option value="">Select color</option>
+    <option value="Red">Red</option>
+    <option value="Blue">Blue</option>
+    <option value="Green">Green</option>
+  </select>
+
+  <p id="result"></p>
+
+  <script>
+    function showColor(selectBox) {
+      let selectedColor = selectBox.value;
+      document.getElementById("result").textContent =
+        "You selected: " + selectedColor;
+    }
+  </script>
+
+</body>
+</html>
